@@ -1,0 +1,5 @@
+/* Revision view. */
+function rev(){const dl=dueList(),hs=hist(),dn=T.filter(t=>o(t.id).s==2),st=[0,1,2].map(i=>dn.filter(t=>o(t.id).r[i]).length);
+return `<div class="g">${NAMES.map((n,i)=>`<section class="cd row">${ring(dn.length?st[i]/dn.length*100:0,"rv"+i,76,9,["#3b5bff","#1fd1b5","#ffb347"][i],`<small>${st[i]}</small>`)}<div><h3>${n} revision</h3><p class="mu">${st[i]} of ${dn.length} completed topics</p></div></section>`).join("")}</div>
+<h2>Revision schedule</h2><section class="cd">${dl.length?dl.slice(0,60).map(revRow).join(""):empty("No revisions waiting","Complete topics and I’ll schedule revisions 1 day, 1 week and 3 weeks later.")}</section>
+<h2>Revision history</h2><section class="cd">${hs.length?hs.slice(0,40).map(v=>`<div class="tp"><span class="si" style="--sc:${COL[v.t.si]}">${ic(ICN[v.t.si],16)}</span><span class="tn">${esc(nm(v.t))}<small>${NAMES[v.i]} revision on ${v.d||"an earlier date"}</small></span></div>`).join(""):empty("No revision yet","Finished revisions will be listed here.")}</section>`}

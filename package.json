@@ -1,0 +1,16 @@
+{
+  "name": "sem3-study-buddy",
+  "version": "1.0.0",
+  "description": "Semester 3 theory syllabus tracker for B.Tech CSE (AI & ML): topics, planner, revision, PYQs and analytics.",
+  "private": true,
+  "scripts": {
+    "start": "npx --yes serve .",
+    "format": "npx --yes prettier --write \"**/*.{js,css,html}\""
+  },
+  "keywords": [
+    "syllabus",
+    "study-tracker",
+    "vanilla-js"
+  ],
+  "license": "MIT"
+}
